@@ -119,16 +119,76 @@ bug and were correct throughout — only the unlabeled aggregate metrics needed 
 ## 🗂️ Repository Structure
 
 ```
-├── ML_Bubble_2026_Defense_IDS_v1.ipynb   # Supervised baseline
-├── ML_Bubble_2026_Defense_IDS_v2.ipynb   # + Unsupervised learning
-├── ML_Bubble_2026_Defense_IDS_v3.ipynb   # + CV, tuning, feature selection
-├── ML_Bubble_2026_Defense_IDS_v4.ipynb   # + Ensembling, threshold tuning, more unsupervised
-├── ML_Bubble_2026_Defense_IDS_v5.ipynb   # + Genuine hybrid supervised/unsupervised
-├── README_v1.md ... README_v5.md          # Per-version documentation
-├── README_comprehensive.md                # This file
-├── README_research.md                     # Iteration history: upgrades, downgrades, trade-offs
-├── README_conclusion.md                   # Final conclusions and recommendations
-└── (generated on run) ids_*.joblib        # Saved models and preprocessing artifacts
+kavachNIDS/
+│
+├── Iteration v1/
+│   ├── README.md
+│   ├── kavachNIDS_v1.ipynb
+│   ├── ids_categorical_encoders.joblib
+│   ├── ids_scaler.joblib
+│   ├── ids_target_encoder.joblib
+│   └── ids_xgboost_model.joblib
+│
+├── Iteration v2/
+│   ├── README.md
+│   ├── kavachNIDS_v2.ipynb
+│   ├── ids_categorical_encoders.joblib
+│   ├── ids_isolation_forest.joblib
+│   ├── ids_kmeans_clusterer.joblib
+│   ├── ids_pca_transformer.joblib
+│   ├── ids_scaler.joblib
+│   ├── ids_target_encoder.joblib
+│   └── ids_xgboost_model.joblib
+│
+├── Iteration v3/
+│   ├── README.md
+│   ├── kavachNIDS_v3.ipynb
+│   ├── ids_categorical_encoders.joblib
+│   ├── ids_isolation_forest.joblib
+│   ├── ids_kmeans_clusterer.joblib
+│   ├── ids_pca_transformer.joblib
+│   ├── ids_scaler.joblib
+│   ├── ids_selected_features.joblib
+│   ├── ids_target_encoder.joblib
+│   └── ids_xgboost_model.joblib
+│
+├── Iteration v4/
+│   ├── README.md
+│   ├── kavachNIDS_v4.ipynb
+│   ├── ids_best_model.joblib
+│   ├── ids_categorical_encoders.joblib
+│   ├── ids_decision_threshold.joblib
+│   ├── ids_isolation_forest.joblib
+│   ├── ids_kmeans_clusterer.joblib
+│   ├── ids_local_outlier_factor.joblib
+│   ├── ids_one_class_svm.joblib
+│   ├── ids_pca_transformer.joblib
+│   ├── ids_scaler.joblib
+│   ├── ids_selected_features.joblib
+│   └── ids_target_encoder.joblib
+│
+├── Iteration v5/
+│   ├── README.md
+│   ├── kavachNIDS_v5.ipynb
+│   ├── ids_best_model.joblib
+│   ├── ids_categorical_encoders.joblib
+│   ├── ids_decision_threshold.joblib
+│   ├── ids_hybrid_feature_model.joblib
+│   ├── ids_isolation_forest.joblib
+│   ├── ids_kmeans_clusterer.joblib
+│   ├── ids_local_outlier_factor.joblib
+│   ├── ids_one_class_svm.joblib
+│   ├── ids_pca_transformer.joblib
+│   ├── ids_pseudolabel_cluster_model.joblib
+│   ├── ids_scaler.joblib
+│   ├── ids_selected_features.joblib
+│   └── ids_target_encoder.joblib
+│
+├── .gitignore
+├── CONCLUSION.md
+├── JUSTIFICATION.md
+├── README.md
+└── RESEARCH.md
 ```
 
 ---
